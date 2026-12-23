@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./ascii.svg" width="460" alt="OM HALDER"/>
-
 <img src="./stats.svg" width="620" alt="Contributions in the last year"/>
 
 [om-halder-portfolio.netlify.app](https://om-halder-portfolio.netlify.app) &nbsp;·&nbsp;
